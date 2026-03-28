@@ -33,9 +33,6 @@ export default function Mainsec() {
             with clean code and smooth UI experiences.
           </p>
 
-          <button className="mt-6 px-6 py-3 bg-blue-700 text-white rounded-xl hover:bg-blue-500 transition duration-300">
-            Download CV
-          </button>
         </div>
 
       </div>
